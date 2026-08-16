@@ -1,0 +1,26 @@
+dataset,metric,value
+IMDb,raw_records,50000
+IMDb,missing_rows_before_cleaning,0
+IMDb,invalid_sentiment_rows_removed,0
+IMDb,duplicate_reviews_removed,418
+IMDb,clean_records,49582
+IMDb,clean_positive,24884
+IMDb,clean_negative,24698
+IMDb,dataset_type,IMDb reviews
+IMDb,records,49582
+IMDb,columns,2
+IMDb,missing_reviews,0
+IMDb,missing_sentiment,0
+IMDb,duplicate_reviews,0
+IMDb,positive_records,24884
+IMDb,negative_records,24698
+OMDb,requested_movies,20
+OMDb,successful_movies,20
+OMDb,failed_movies,0
+OMDb,failed_titles,
+OMDb,dataset_type,OMDb movies
+OMDb,records,20
+OMDb,duplicate_imdb_ids,0
+OMDb,missing_titles,0
+OMDb,missing_imdb_ids,0
+OMDb,missing_ratings,0

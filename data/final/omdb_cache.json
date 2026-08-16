@@ -1,0 +1,802 @@
+{
+  "titanic": {
+    "Title": "Titanic",
+    "Year": "1997",
+    "Rated": "PG-13",
+    "Released": "19 Dec 1997",
+    "Runtime": "194 min",
+    "Genre": "Drama, Romance",
+    "Director": "James Cameron",
+    "Writer": "James Cameron",
+    "Actors": "Leonardo DiCaprio, Kate Winslet, Billy Zane",
+    "Plot": "A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated R.M.S. Titanic.",
+    "Language": "English, Swedish, Italian, French",
+    "Country": "United States, Mexico",
+    "Awards": "Won 11 Oscars. 126 wins & 84 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzYyN2FiZmUtYWYzMy00MzViLWJkZTMtOGY1ZjgzNWMwN2YxXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.0/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "88%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "75/100"
+      }
+    ],
+    "Metascore": "75",
+    "imdbRating": "8.0",
+    "imdbVotes": "1,389,357",
+    "imdbID": "tt0120338",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$674,354,882",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "inception": {
+    "Title": "Inception",
+    "Year": "2010",
+    "Rated": "PG-13",
+    "Released": "16 Jul 2010",
+    "Runtime": "148 min",
+    "Genre": "Action, Adventure, Sci-Fi",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan",
+    "Actors": "Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page",
+    "Plot": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO, but his tragic past may doom the project and his team to disaster.",
+    "Language": "English, Japanese, French",
+    "Country": "United Kingdom, United States",
+    "Awards": "Won 4 Oscars. 160 wins & 220 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.8/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "87%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "74/100"
+      }
+    ],
+    "Metascore": "74",
+    "imdbRating": "8.8",
+    "imdbVotes": "2,811,614",
+    "imdbID": "tt1375666",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$292,587,330",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "the dark knight": {
+    "Title": "The Dark Knight",
+    "Year": "2008",
+    "Rated": "PG-13",
+    "Released": "18 Jul 2008",
+    "Runtime": "152 min",
+    "Genre": "Action, Crime, Drama",
+    "Director": "Christopher Nolan",
+    "Writer": "Jonathan Nolan, Christopher Nolan, David S. Goyer",
+    "Actors": "Christian Bale, Heath Ledger, Aaron Eckhart",
+    "Plot": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness.",
+    "Language": "English, Mandarin",
+    "Country": "United States, United Kingdom",
+    "Awards": "Won 2 Oscars. 163 wins & 165 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "9.1/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "94%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "85/100"
+      }
+    ],
+    "Metascore": "85",
+    "imdbRating": "9.1",
+    "imdbVotes": "3,161,907",
+    "imdbID": "tt0468569",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$534,987,076",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "interstellar": {
+    "Title": "Interstellar",
+    "Year": "2014",
+    "Rated": "PG-13",
+    "Released": "07 Nov 2014",
+    "Runtime": "169 min",
+    "Genre": "Adventure, Drama, Sci-Fi",
+    "Director": "Christopher Nolan",
+    "Writer": "Jonathan Nolan, Christopher Nolan",
+    "Actors": "Matthew McConaughey, Anne Hathaway, Jessica Chastain",
+    "Plot": "When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot, Joseph Cooper, is tasked to pilot a spacecraft, along with a team of researchers, to find a new planet for humans.",
+    "Language": "English",
+    "Country": "United States, United Kingdom, Canada",
+    "Awards": "Won 1 Oscar. 45 wins & 148 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.7/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "73%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "74/100"
+      }
+    ],
+    "Metascore": "74",
+    "imdbRating": "8.7",
+    "imdbVotes": "2,516,752",
+    "imdbID": "tt0816692",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$203,227,580",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "avatar": {
+    "Title": "Avatar",
+    "Year": "2009",
+    "Rated": "PG-13",
+    "Released": "18 Dec 2009",
+    "Runtime": "162 min",
+    "Genre": "Action, Adventure, Fantasy",
+    "Director": "James Cameron",
+    "Writer": "James Cameron",
+    "Actors": "Sam Worthington, Zoe Saldaña, Sigourney Weaver",
+    "Plot": "A paraplegic Marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.",
+    "Language": "English, Spanish",
+    "Country": "United States, United Kingdom",
+    "Awards": "Won 3 Oscars. 91 wins & 131 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDEzMmQwZjctZWU2My00MWNlLWE0NjItMDJlYTRlNGJiZjcyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "7.9/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "81%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "83/100"
+      }
+    ],
+    "Metascore": "83",
+    "imdbRating": "7.9",
+    "imdbVotes": "1,486,308",
+    "imdbID": "tt0499549",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$785,221,649",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "the matrix": {
+    "Title": "The Matrix",
+    "Year": "1999",
+    "Rated": "R",
+    "Released": "31 Mar 1999",
+    "Runtime": "136 min",
+    "Genre": "Action, Sci-Fi",
+    "Director": "Lana Wachowski, Lilly Wachowski",
+    "Writer": "Lilly Wachowski, Lana Wachowski",
+    "Actors": "Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss",
+    "Plot": "When a beautiful stranger leads computer hacker Neo to a forbidding underworld, he discovers the shocking truth--the life he knows is the elaborate deception of an evil cyber-intelligence.",
+    "Language": "English",
+    "Country": "United States, Australia",
+    "Awards": "Won 4 Oscars. 42 wins & 52 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.7/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "83%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "73/100"
+      }
+    ],
+    "Metascore": "73",
+    "imdbRating": "8.7",
+    "imdbVotes": "2,243,093",
+    "imdbID": "tt0133093",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$177,559,005",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "gladiator": {
+    "Title": "Gladiator",
+    "Year": "2000",
+    "Rated": "R",
+    "Released": "05 May 2000",
+    "Runtime": "155 min",
+    "Genre": "Action, Adventure, Drama",
+    "Director": "Ridley Scott",
+    "Writer": "David Franzoni, John Logan, William Nicholson",
+    "Actors": "Russell Crowe, Joaquin Phoenix, Connie Nielsen",
+    "Plot": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+    "Language": "English",
+    "Country": "United States, United Kingdom, Malta, Morocco",
+    "Awards": "Won 5 Oscars. 61 wins & 105 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYWQ4YmNjYjEtOWE1Zi00Y2U4LWI4NTAtMTU0MjkxNWQ1ZmJiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.5/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "80%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "67/100"
+      }
+    ],
+    "Metascore": "67",
+    "imdbRating": "8.5",
+    "imdbVotes": "1,844,518",
+    "imdbID": "tt0172495",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$187,705,427",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "forrest gump": {
+    "Title": "Forrest Gump",
+    "Year": "1994",
+    "Rated": "PG-13",
+    "Released": "06 Jul 1994",
+    "Runtime": "142 min",
+    "Genre": "Drama, Romance",
+    "Director": "Robert Zemeckis",
+    "Writer": "Winston Groom, Eric Roth",
+    "Actors": "Tom Hanks, Robin Wright, Gary Sinise",
+    "Plot": "The history of the United States from the 1950s to the '70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart.",
+    "Language": "English",
+    "Country": "United States",
+    "Awards": "Won 6 Oscars. 51 wins & 74 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.8/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "75%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "82/100"
+      }
+    ],
+    "Metascore": "82",
+    "imdbRating": "8.8",
+    "imdbVotes": "2,493,306",
+    "imdbID": "tt0109830",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$330,455,270",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "the godfather": {
+    "Title": "The Godfather",
+    "Year": "1972",
+    "Rated": "R",
+    "Released": "24 Mar 1972",
+    "Runtime": "175 min",
+    "Genre": "Crime, Drama",
+    "Director": "Francis Ford Coppola",
+    "Writer": "Mario Puzo, Francis Ford Coppola",
+    "Actors": "Marlon Brando, Al Pacino, James Caan",
+    "Plot": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+    "Language": "English, Italian, Latin",
+    "Country": "United States",
+    "Awards": "Won 3 Oscars. 31 wins & 31 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "9.2/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "97%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "100/100"
+      }
+    ],
+    "Metascore": "100",
+    "imdbRating": "9.2",
+    "imdbVotes": "2,222,804",
+    "imdbID": "tt0068646",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$136,381,073",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "pulp fiction": {
+    "Title": "Pulp Fiction",
+    "Year": "1994",
+    "Rated": "R",
+    "Released": "14 Oct 1994",
+    "Runtime": "154 min",
+    "Genre": "Crime, Drama",
+    "Director": "Quentin Tarantino",
+    "Writer": "Quentin Tarantino, Roger Avary",
+    "Actors": "John Travolta, Uma Thurman, Samuel L. Jackson",
+    "Plot": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+    "Language": "English, Spanish, French",
+    "Country": "United States",
+    "Awards": "Won 1 Oscar. 69 wins & 72 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_QL75_UY562_CR3,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.8/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "92%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "95/100"
+      }
+    ],
+    "Metascore": "95",
+    "imdbRating": "8.8",
+    "imdbVotes": "2,431,656",
+    "imdbID": "tt0110912",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$107,928,762",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "the shawshank redemption": {
+    "Title": "The Shawshank Redemption",
+    "Year": "1994",
+    "Rated": "R",
+    "Released": "14 Oct 1994",
+    "Runtime": "142 min",
+    "Genre": "Drama",
+    "Director": "Frank Darabont",
+    "Writer": "Stephen King, Frank Darabont",
+    "Actors": "Tim Robbins, Morgan Freeman, Bob Gunton",
+    "Plot": "After a banker is sentenced to life in Shawshank Prison, he forms an unlikely friendship with a seasoned inmate and clings to hope amid cruelty and corruption.",
+    "Language": "English",
+    "Country": "United States",
+    "Awards": "Nominated for 7 Oscars. 21 wins & 43 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "9.3/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "89%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "82/100"
+      }
+    ],
+    "Metascore": "82",
+    "imdbRating": "9.3",
+    "imdbVotes": "3,221,305",
+    "imdbID": "tt0111161",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$28,767,189",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "the lord of the rings: the fellowship of the ring": {
+    "Title": "The Lord of the Rings: The Fellowship of the Ring",
+    "Year": "2001",
+    "Rated": "PG-13",
+    "Released": "19 Dec 2001",
+    "Runtime": "178 min",
+    "Genre": "Adventure, Drama, Fantasy",
+    "Director": "Peter Jackson",
+    "Writer": "J.R.R. Tolkien, Fran Walsh, Philippa Boyens",
+    "Actors": "Elijah Wood, Ian McKellen, Orlando Bloom",
+    "Plot": "A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.",
+    "Language": "English, Sindarin",
+    "Country": "New Zealand, United States",
+    "Awards": "Won 4 Oscars. 126 wins & 127 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzIxMDQ2YTctNDY4MC00ZTRhLTk4ODQtMTVlOWY4NTdiYmMwXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.9/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "91%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "92/100"
+      }
+    ],
+    "Metascore": "92",
+    "imdbRating": "8.9",
+    "imdbVotes": "2,203,785",
+    "imdbID": "tt0120737",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$325,873,309",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "the lord of the rings: the two towers": {
+    "Title": "The Lord of the Rings: The Two Towers",
+    "Year": "2002",
+    "Rated": "PG-13",
+    "Released": "18 Dec 2002",
+    "Runtime": "179 min",
+    "Genre": "Adventure, Drama, Fantasy",
+    "Director": "Peter Jackson",
+    "Writer": "J.R.R. Tolkien, Fran Walsh, Philippa Boyens",
+    "Actors": "Elijah Wood, Ian McKellen, Viggo Mortensen",
+    "Plot": "While Frodo and Sam edge closer to Mordor with the help of the shifty Gollum, the divided fellowship makes a stand against Sauron's new ally, Saruman, and his hordes of Isengard.",
+    "Language": "English, Sindarin, Old English",
+    "Country": "New Zealand, United States",
+    "Awards": "Won 2 Oscars. 132 wins & 139 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMGQxMDdiOWUtYjc1Ni00YzM1LWE2NjMtZTg3Y2JkMjEzMTJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,14,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.8/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "95%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "87/100"
+      }
+    ],
+    "Metascore": "87",
+    "imdbRating": "8.8",
+    "imdbVotes": "1,954,618",
+    "imdbID": "tt0167261",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$350,104,956",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "the lord of the rings: the return of the king": {
+    "Title": "The Lord of the Rings: The Return of the King",
+    "Year": "2003",
+    "Rated": "PG-13",
+    "Released": "17 Dec 2003",
+    "Runtime": "201 min",
+    "Genre": "Adventure, Drama, Fantasy",
+    "Director": "Peter Jackson",
+    "Writer": "J.R.R. Tolkien, Fran Walsh, Philippa Boyens",
+    "Actors": "Elijah Wood, Viggo Mortensen, Ian McKellen",
+    "Plot": "Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring.",
+    "Language": "English, Quenya, Old English, Sindarin",
+    "Country": "New Zealand, United States",
+    "Awards": "Won 11 Oscars. 215 wins & 124 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTZkMjBjNWMtZGI5OC00MGU0LTk4ZTItODg2NWM3NTVmNWQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "9.0/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "94%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "94/100"
+      }
+    ],
+    "Metascore": "94",
+    "imdbRating": "9.0",
+    "imdbVotes": "2,161,991",
+    "imdbID": "tt0167260",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$386,975,644",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "jurassic park": {
+    "Title": "Jurassic Park",
+    "Year": "1993",
+    "Rated": "PG-13",
+    "Released": "11 Jun 1993",
+    "Runtime": "127 min",
+    "Genre": "Action, Adventure, Sci-Fi",
+    "Director": "Steven Spielberg",
+    "Writer": "Michael Crichton, David Koepp",
+    "Actors": "Sam Neill, Laura Dern, Jeff Goldblum",
+    "Plot": "An industrialist invites some experts to visit his theme park of cloned dinosaurs. After a power failure, the creatures run loose, putting everyone's lives, including his grandchildren's, in danger.",
+    "Language": "English, Spanish",
+    "Country": "United States",
+    "Awards": "Won 3 Oscars. 44 wins & 27 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_SX300.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.2/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "91%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "68/100"
+      }
+    ],
+    "Metascore": "68",
+    "imdbRating": "8.2",
+    "imdbVotes": "1,167,043",
+    "imdbID": "tt0107290",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$407,185,075",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "the silence of the lambs": {
+    "Title": "The Silence of the Lambs",
+    "Year": "1991",
+    "Rated": "R",
+    "Released": "14 Feb 1991",
+    "Runtime": "118 min",
+    "Genre": "Crime, Drama, Horror",
+    "Director": "Jonathan Demme",
+    "Writer": "Thomas Harris, Ted Tally",
+    "Actors": "Jodie Foster, Anthony Hopkins, Scott Glenn",
+    "Plot": "A young F.B.I. cadet must receive the help of an incarcerated and manipulative cannibal killer to help catch another serial killer, a madman who skins his victims.",
+    "Language": "English, Latin",
+    "Country": "United States",
+    "Awards": "Won 5 Oscars. 71 wins & 50 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDdhOGJhYzctYzYwZC00YmI2LWI0MjctYjg4ODdlMDExYjBlXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.6/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "95%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "86/100"
+      }
+    ],
+    "Metascore": "86",
+    "imdbRating": "8.6",
+    "imdbVotes": "1,718,588",
+    "imdbID": "tt0102926",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$130,742,922",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "fight club": {
+    "Title": "Fight Club",
+    "Year": "1999",
+    "Rated": "R",
+    "Released": "15 Oct 1999",
+    "Runtime": "139 min",
+    "Genre": "Crime, Drama, Thriller",
+    "Director": "David Fincher",
+    "Writer": "Chuck Palahniuk, Jim Uhls",
+    "Actors": "Brad Pitt, Edward Norton, Meat Loaf",
+    "Plot": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+    "Language": "English",
+    "Country": "United States, Germany",
+    "Awards": "Nominated for 1 Oscar. 12 wins & 38 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.8/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "81%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "67/100"
+      }
+    ],
+    "Metascore": "67",
+    "imdbRating": "8.8",
+    "imdbVotes": "2,601,857",
+    "imdbID": "tt0137523",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$37,834,891",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "the green mile": {
+    "Title": "The Green Mile",
+    "Year": "1999",
+    "Rated": "R",
+    "Released": "10 Dec 1999",
+    "Runtime": "189 min",
+    "Genre": "Crime, Drama, Fantasy",
+    "Director": "Frank Darabont",
+    "Writer": "Stephen King, Frank Darabont",
+    "Actors": "Tom Hanks, Michael Clarke Duncan, David Morse",
+    "Plot": "A death row guard learns that a gentle giant in his charge possesses a mysterious gift.",
+    "Language": "English, French",
+    "Country": "United States",
+    "Awards": "Nominated for 4 Oscars. 15 wins & 37 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTUxMzQyNjA5MF5BMl5BanBnXkFtZTYwOTU2NTY3._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.6/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "78%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "61/100"
+      }
+    ],
+    "Metascore": "61",
+    "imdbRating": "8.6",
+    "imdbVotes": "1,557,536",
+    "imdbID": "tt0120689",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$136,801,374",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "saving private ryan": {
+    "Title": "Saving Private Ryan",
+    "Year": "1998",
+    "Rated": "R",
+    "Released": "24 Jul 1998",
+    "Runtime": "169 min",
+    "Genre": "Drama, War",
+    "Director": "Steven Spielberg",
+    "Writer": "Robert Rodat",
+    "Actors": "Tom Hanks, Matt Damon, Tom Sizemore",
+    "Plot": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose comrades have been killed in action.",
+    "Language": "English, French, German, Czech",
+    "Country": "United States",
+    "Awards": "Won 5 Oscars. 79 wins & 75 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZGZhZGQ1ZWUtZTZjYS00MDJhLWFkYjctN2ZlYjE5NWYwZDM2XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.6/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "94%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "91/100"
+      }
+    ],
+    "Metascore": "91",
+    "imdbRating": "8.6",
+    "imdbVotes": "1,635,552",
+    "imdbID": "tt0120815",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$217,049,603",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  "the departed": {
+    "Title": "The Departed",
+    "Year": "2006",
+    "Rated": "R",
+    "Released": "06 Oct 2006",
+    "Runtime": "151 min",
+    "Genre": "Crime, Drama, Thriller",
+    "Director": "Martin Scorsese",
+    "Writer": "William Monahan, Alan Mak, Felix Chong",
+    "Actors": "Leonardo DiCaprio, Matt Damon, Jack Nicholson",
+    "Plot": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.",
+    "Language": "English, Cantonese",
+    "Country": "United States, Hong Kong",
+    "Awards": "Won 4 Oscars. 100 wins & 141 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTI1MTY2OTIxNV5BMl5BanBnXkFtZTYwNjQ4NjY3._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.5/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "91%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "85/100"
+      }
+    ],
+    "Metascore": "85",
+    "imdbRating": "8.5",
+    "imdbVotes": "1,551,506",
+    "imdbID": "tt0407887",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$132,399,394",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  }
+}

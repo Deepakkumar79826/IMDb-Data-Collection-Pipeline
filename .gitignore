@@ -1,0 +1,19 @@
+venv/
+.venv/
+env/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Generated outputs
+reports/figures/
+data/processed/*.csv
+data/final/*.csv
+
+# Keep the raw dataset out of Git if it is large or redistributed under its own terms.
+data/raw/*.csv
+
+# Streamlit local secrets
+.streamlit/secrets.toml

@@ -1,0 +1,1 @@
+"""IMDb data collection pipeline package."""
